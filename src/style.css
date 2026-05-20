@@ -1,0 +1,14 @@
+.dashboard-btn{
+  display:inline-block;
+  margin-top:20px;
+  padding:12px 20px;
+  background:#2563eb;
+  color:white;
+  text-decoration:none;
+  border-radius:8px;
+  font-weight:bold;
+}
+
+.dashboard-btn:hover{
+  background:#1d4ed8;
+}
